@@ -1542,6 +1542,8 @@ set_src(GAME_SERVER GLOB_RECURSE src/game/server
   gamecontext.h
   gamecontroller.cpp
   gamecontroller.h
+  gamemodes/bomb/rebombed.cpp
+  gamemodes/bomb/rebombed.h
   gamemodes/infection/reinfected.cpp
   gamemodes/infection/reinfected.h
   gamemodes/infection/riwall.cpp
